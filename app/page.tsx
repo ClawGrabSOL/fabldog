@@ -28,8 +28,8 @@ function useTradingData() {
     position: 'LONG',
     leverage: '5x',
     asset: 'BTC-PERP',
-    entry: 67842.50,
-    current: 68124.30,
+    entry: 59124.50,
+    current: 59892.40,
     pnl: 2.41,
     pnlUsd: 1247.80,
     volume24h: 847392847,
@@ -62,9 +62,9 @@ function useTradingData() {
 // Price ticker data
 function usePriceTicker() {
   const [prices, setPrices] = useState([
-    { symbol: 'BTC', price: 68124.30, change: 2.4 },
-    { symbol: 'ETH', price: 3847.20, change: 1.8 },
-    { symbol: 'SOL', price: 172.45, change: 5.2 },
+    { symbol: 'BTC', price: 59892.40, change: -1.2 },
+    { symbol: 'ETH', price: 2847.20, change: -0.8 },
+    { symbol: 'SOL', price: 142.35, change: 2.1 },
     { symbol: 'DOGE', price: 0.1842, change: -1.2 },
   ]);
 
